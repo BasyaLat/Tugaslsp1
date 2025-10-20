@@ -1,0 +1,93 @@
+/* Reset Dasar */
+body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+	background-color: #f4f4f4;
+}
+
+nav a  {
+	text-align: right;
+	justify-content: center;
+	text-decoration: none;
+}
+
+nav   {
+	background-color: aquamarine;
+	padding: 10px;
+	text-align: center;
+	justify-content: center;
+}
+
+.container {
+	max-width: 1000px; /* Batasan lebar halaman */
+	margin: 0 auto;
+	padding: 10px;
+	background-color: white;
+}
+
+/* Area Gambar Utama Besar (Hero) */
+.hero-section {
+	width: 100%;
+	margin-bottom: 20px;
+	background-color: #d30cc9; /* Latar belakang untuk area gambar */
+	padding: 0px;
+}
+
+.hero-section .main-image {
+	width: 1000px;
+	height: 100px;
+	display: block;
+	border-radius: 5px;
+}
+
+.gallery {
+	padding: 10px 0;
+	margin-bottom: 20px;
+}
+
+.gallery-heading {
+	text-align: left;
+	margin-bottom: 10px;
+	font-size: 1.5em;
+	color: #333;
+}
+
+.gallery-flex-container {
+	display: flex;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+.gallery-item {
+	flex: 1;
+	min-width: 0;
+	text-align: center;
+}
+
+.gallery-item img {
+	width: 100%;
+	height: 200px;
+	display: block;
+	border-radius: 5px;
+	/* Tambahkan border seperti di slide */
+	border: 3px solid #ccc;
+	box-sizing: border-box;
+	object-fit: cover;
+}
+
+/* Bagian Teks "Tentang Kami" */
+.about-us {
+	padding: 20px 0;
+	border-top: 1px solid #ddd;
+}
+
+.about-us h2 {
+	color: #333;
+	margin-bottom: 15px;
+}
+
+.about-us p {
+	line-height: 1.6;
+	color: #555;
+	text-align: justify;
+}
